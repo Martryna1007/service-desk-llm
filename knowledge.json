@@ -1,0 +1,56 @@
+[
+  {
+    "id": "KB-101",
+    "title": "Reset hasła",
+    "category": "Konto i dostęp",
+    "steps": [
+      "Otwórz firmowy portal samoobsługowy z zakładki IT w intranecie.",
+      "Wybierz reset hasła i postępuj zgodnie z instrukcjami w portalu."
+    ]
+  },
+  {
+    "id": "KB-102",
+    "title": "Utrata telefonu MFA",
+    "category": "Konto i dostęp",
+    "steps": [
+      "Zgłoś utratę urządzenia do Service Desk przez zweryfikowany kanał kontaktu.",
+      "Przygotuj się na weryfikację tożsamości. Konsultant wyjaśni, jak ponownie zarejestrować urządzenie MFA."
+    ]
+  },
+  {
+    "id": "KB-201",
+    "title": "Problem z połączeniem VPN",
+    "category": "Sieć i VPN",
+    "steps": [
+      "Sprawdź, czy połączenie internetowe działa także bez VPN.",
+      "Uruchom ponownie klienta VPN. Jeśli błąd wróci, przekaż Service Desk kod błędu i godzinę zdarzenia."
+    ]
+  },
+  {
+    "id": "KB-301",
+    "title": "Dokument utknął w kolejce drukowania",
+    "category": "Sprzęt i druk",
+    "steps": [
+      "Otwórz kolejkę właściwej drukarki i anuluj wyłącznie swój dokument.",
+      "Sprawdź, czy drukarka jest online, po czym wyślij jedną stronę testową."
+    ]
+  },
+  {
+    "id": "KB-401",
+    "title": "Podejrzana wiadomość phishingowa",
+    "category": "Bezpieczeństwo",
+    "steps": [
+      "Użyj funkcji zgłaszania phishingu w firmowym kliencie poczty.",
+      "Jeśli dane zostały już podane, zgłoś to niezwłocznie zespołowi bezpieczeństwa zweryfikowanym kanałem."
+    ]
+  },
+  {
+    "id": "KB-501",
+    "title": "Wniosek o dostęp do aplikacji",
+    "category": "Konto i dostęp",
+    "steps": [
+      "Złóż wniosek o dostęp przez katalog usług IT.",
+      "Podaj nazwę aplikacji i uzasadnienie biznesowe. Dostęp zostanie rozpatrzony przez właściciela aplikacji."
+    ]
+  }
+]
