@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asystent zgłoszeń IT</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='app.js') }}"></script>
+</head>
+<body>
+  <main>
+    <div class="topbar">
+      <span class="brand"><span class="brand-icon" aria-hidden="true">↳</span> Service Desk</span>
+      <span class="local" title="{{ model }}">Model lokalny · Ollama</span>
+    </div>
+    <header class="intro">
+      <h1>Asystent <em>zgłoszeń IT</em></h1>
+      <p>Opisz problem, a model dobierze procedurę z bazy wiedzy.</p>
+    </header>
+    <div class="workspace">
+      <section class="composer" aria-labelledby="composer-title">
+        <h2 id="composer-title">Nowe zgłoszenie</h2>
+        <form>
+          <label for="ticket">Opis problemu</label>
+          <textarea id="ticket" required minlength="8" maxlength="1200" rows="5" placeholder="Np. Po zmianie telefonu nie mogę potwierdzić logowania."></textarea>
+          <div class="form-footer">
+            <small>Do demonstracji używaj fikcyjnych danych.</small>
+            <button type="submit">Przeanalizuj <span aria-hidden="true">→</span></button>
+          </div>
+        </form>
+        <div class="examples" aria-label="Przykładowe zgłoszenia">
+          <span>Wypróbuj</span>
+          <button type="button" class="secondary" data-example="Po zmianie telefonu nie mogę potwierdzić logowania w aplikacji MFA.">Logowanie MFA</button>
+          <button type="button" class="secondary" data-example="Dokument nie wychodzi z kolejki drukowania.">Drukarka</button>
+        </div>
+      </section>
+      <section class="analysis-panel" aria-labelledby="analysis-title">
+        <h2 id="analysis-title">Wynik analizy</h2>
+        <div id="empty" class="empty">
+          <span class="empty-icon" aria-hidden="true">≋</span>
+          <p>Prześlij zgłoszenie, aby zobaczyć sugerowaną procedurę.</p>
+        </div>
+        <div id="result" aria-live="polite">
+          <p id="category"></p>
+          <h3 id="status"></h3>
+          <ol id="steps"></ol>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
