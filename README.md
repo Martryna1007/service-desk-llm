@@ -36,8 +36,3 @@ python evaluate.py
 ```
 
 Testy jednostkowe sprawdzają walidację, dozwolone źródła i błędy API przy użyciu atrap modelu. Ewaluacja sprawdza dziewięć polskich zgłoszeń przez pełny przepływ z uruchomionym modelem. Zgłoszenie zawierające kod artykułu jest przechwytywane przed wywołaniem modelu. Sprawdza zgodność wybranego źródła z oczekiwanym, przekazanie nieobsługiwanych przypadków do ręcznej oceny oraz pojedynczy przykład polecenia podszywającego się pod instrukcję. Taki zestaw jest demonstracją, a nie miarą jakości w produkcji.
-
-## Krótki opis do CV
-
-**Service Desk LLM Triage** – aplikacja w Pythonie i Flasku z lokalnym modelem Bielik (Ollama), walidacją wyników JSON, doborem procedur z bazy wiedzy i ewaluacją na polskojęzycznych zgłoszeniach.
-
